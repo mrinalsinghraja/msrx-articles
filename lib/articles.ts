@@ -42,6 +42,20 @@ export interface Article {
 /** Newest first. */
 export const articles: Article[] = [
   {
+    slug: "claude-lattice-cryptography-crisis",
+    title: "The Encryption Scare: What Claude’s Lattice Papers Really Show, and What They Do Not",
+    subtitle: "A source-by-source look at Anthropic’s 30 November 2026 lattice papers, the RSA-2048 rumour, what reviewers call a galactic quantum attack, and what to do now",
+    description:
+      "On 30 November 2026 Anthropic published four lattice-cryptography papers found with an unreleased Claude model. This sourced explainer uses the papers, the independent review group’s assessment and NIST’s documents to show what was found, why RSA-2048 was not cracked, why the attack is called galactic, and what experts advise.",
+    published: "2026-12-01",
+    updated: "2026-12-01",
+    readingMinutes: 20,
+    levels: ["Beginner", "Intermediate", "Advanced"],
+    series: "The AI World",
+    tags: ["Post-quantum cryptography", "Lattice cryptography", "ML-KEM", "ML-DSA", "RSA", "Anthropic", "Quantum computing", "NIST"],
+    accent: "#7C3AED",
+  },
+  {
     slug: "microsoft-365-24-hour-blackout",
     title: "The 24-Hour Blackout: What Really Happened When Microsoft 365 Went Dark Worldwide",
     subtitle: "A source-by-source account of the 12–14 November 2026 outage: what failed, how Microsoft says it happened, what is ruled out, and what nobody knows yet",
