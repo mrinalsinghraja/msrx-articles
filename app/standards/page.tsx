@@ -11,7 +11,10 @@ export const metadata: Metadata = {
   title: "Editorial standards",
   description: DESCRIPTION,
   alternates: { canonical: path },
-  openGraph: { title: `Editorial standards — ${SITE_NAME}`, description: DESCRIPTION, url: abs(path), siteName: SITE_NAME, type: "website" },
+  openGraph: { title: `Editorial standards — ${SITE_NAME}`, description: DESCRIPTION, url: abs(path), siteName: SITE_NAME, type: "website", images: ["/opengraph-image"] },
+  // A page-level openGraph drops the layout's image, and without its own twitter block the page
+  // shared with the home page's Twitter title.
+  twitter: { card: "summary_large_image", title: `Editorial standards — ${SITE_NAME}`, description: DESCRIPTION, images: ["/opengraph-image"] },
 };
 
 const trail = [
