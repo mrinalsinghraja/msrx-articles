@@ -17,7 +17,10 @@ export const metadata: Metadata = {
   title: `${AUTHOR.name}, author`,
   description: DESCRIPTION,
   alternates: { canonical: path },
-  openGraph: { title: `${AUTHOR.name} — ${SITE_NAME}`, description: DESCRIPTION, url: abs(path), siteName: SITE_NAME, type: "profile" },
+  openGraph: { title: `${AUTHOR.name} — ${SITE_NAME}`, description: DESCRIPTION, url: abs(path), siteName: SITE_NAME, type: "profile", images: ["/opengraph-image"] },
+  // A page-level openGraph drops the layout's image, and without its own twitter block the page
+  // shared with the home page's Twitter title.
+  twitter: { card: "summary_large_image", title: `${AUTHOR.name} — ${SITE_NAME}`, description: DESCRIPTION, images: ["/opengraph-image"] },
 };
 
 const trail = [
