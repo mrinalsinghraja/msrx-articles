@@ -123,7 +123,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="border-t border-[var(--border)]">
           <div className="max-w-6xl mx-auto px-5 sm:px-6 py-10 flex flex-col sm:flex-row gap-4 sm:items-center sm:justify-between text-[13.5px] text-[var(--text-tertiary)]">
             <p>
-              © {new Date().getFullYear()} {AUTHOR.name} · Part of <a href={MAIN_SITE} className="hover:text-[var(--text-primary)] underline underline-offset-4">MSRX</a>
+              © {new Date().getFullYear()} <a href="https://www.msrx.co.in/mrinal-singh-raja" className="hover:text-[var(--text-primary)] underline underline-offset-4">{AUTHOR.name}</a> · Part of <a href={MAIN_SITE} className="hover:text-[var(--text-primary)] underline underline-offset-4">MSRX</a>
             </p>
             <nav aria-label="Footer" className="flex flex-wrap gap-x-5 gap-y-2">
               <Link href="/" className="hover:text-[var(--text-primary)]">All articles</Link>
@@ -136,6 +136,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
         </footer>
 
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: '{"@context":"https://schema.org","@type":"WebSite","@id":"https://articles.msrx.co.in/#website","url":"https://articles.msrx.co.in/","creator":{"@type":"Person","@id":"https://mrinalsinghraja.github.io/#person","name":"Mrinal Singh Raja","url":"https://www.msrx.co.in/mrinal-singh-raja"},"publisher":{"@type":"Organization","@id":"https://www.msrx.co.in/#organization","name":"MSRX","url":"https://www.msrx.co.in"}}' }} />
         <SiteAnalytics />
       </body>
     </html>
