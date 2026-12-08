@@ -42,6 +42,21 @@ export interface Article {
 /** Newest first. */
 export const articles: Article[] = [
   {
+    slug: "post-quantum-cryptography-cookbook",
+    title: "The Post-Quantum Cookbook: What PQC Is, Why It Is Urgent, and How to Move Your Organisation, Step by Step",
+    subtitle: "A complete, sourced guide from first principles to production: the quantum and AI threat, the mathematics, NIST’s standards and deadlines, real lab runs you can repeat, and a recipe for applications and infrastructure",
+    description:
+      "Post-quantum cryptography replaces the RSA and elliptic-curve maths that a large quantum computer would break. This long guide explains why the move is urgent, how ML-KEM, ML-DSA and SLH-DSA work, what NIST, the US, UK, EU and India require and when, and gives a tested, step-by-step recipe with real commands for inventory, hybrid TLS, SSH, certificates and suppliers.",
+    published: "2026-12-08",
+    updated: "2026-12-08",
+    readingMinutes: 38,
+    levels: ["Beginner", "Intermediate", "Advanced"],
+    series: "The AI World",
+    tags: ["Post-quantum cryptography", "PQC migration", "ML-KEM", "ML-DSA", "SLH-DSA", "Hybrid TLS", "Crypto-agility", "CBOM", "NIST IR 8547", "Quantum computing"],
+    accent: "#0E7490",
+    longFeature: true,
+  },
+  {
     slug: "big-tech-post-quantum-call",
     title: "The Post-Quantum Call: Why the NSA and Big Tech Say “Move Now”, and What the AI Labs Found",
     subtitle: "A document-by-document look at the week of 2 December 2026: the NSA’s warning, the companies’ joint statement and its changing signers, what Anthropic and OpenAI say they found, and the new migration dates",
