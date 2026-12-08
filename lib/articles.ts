@@ -42,6 +42,20 @@ export interface Article {
 /** Newest first. */
 export const articles: Article[] = [
   {
+    slug: "big-tech-post-quantum-call",
+    title: "The Post-Quantum Call: Why the NSA and Big Tech Say “Move Now”, and What the AI Labs Found",
+    subtitle: "A document-by-document look at the week of 2 December 2026: the NSA’s warning, the companies’ joint statement and its changing signers, what Anthropic and OpenAI say they found, and the new migration dates",
+    description:
+      "On 2 December 2026 the NSA told national security systems to move to post-quantum cryptography immediately, after AI labs disclosed weaknesses in some cryptography in use, and Amazon, Apple, Google, Microsoft, OpenAI, Anthropic and others backed the call. This sourced explainer reads the documents, tracks the signer list, and sets out what is known and what is not.",
+    published: "2026-12-08",
+    updated: "2026-12-08",
+    readingMinutes: 15,
+    levels: ["Beginner", "Intermediate", "Advanced"],
+    series: "The AI World",
+    tags: ["Post-quantum cryptography", "NSA", "CNSA 2.0", "ML-KEM", "ML-DSA", "Anthropic", "OpenAI", "Cloudflare", "Harvest now decrypt later"],
+    accent: "#0F766E",
+  },
+  {
     slug: "claude-lattice-cryptography-crisis",
     title: "The Encryption Scare: What Claude’s Lattice Papers Really Show, and What They Do Not",
     subtitle: "A source-by-source look at Anthropic’s 30 November 2026 lattice papers, the RSA-2048 rumour, what reviewers call a galactic quantum attack, and what to do now",
