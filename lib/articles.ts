@@ -42,6 +42,20 @@ export interface Article {
 /** Newest first. */
 export const articles: Article[] = [
   {
+    slug: "australia-six-minutes-cyber-reports",
+    title: "One Report Every Six Minutes: What Australia’s Cyber Agency Counted, and What December 2026’s Breaches Show",
+    subtitle: "A source-by-source check of “hacked every six minutes”: what the Signals Directorate’s 82,000 reports measure, what Woolworths and Australia Post said was taken, the minister’s 31-minute claim, and what is not yet shown about AI and linked breaches",
+    description:
+      "Australia’s cyber agency received more than 82,000 cybercrime reports in 2025–26, about one every six minutes, and in December 2026 Woolworths and Australia Post disclosed breaches affecting millions. This sourced explainer separates reports from attacks, sets out what each company said was taken, weighs the AI and 31-minute claims, and lists what is still unknown.",
+    published: "2026-12-12",
+    updated: "2026-12-12",
+    readingMinutes: 12,
+    levels: ["Beginner", "Intermediate", "Advanced"],
+    series: "The AI World",
+    tags: ["Australia", "Cyber Threat Report", "Data breach", "Woolworths", "Australia Post", "AI and cybersecurity", "Cybercrime statistics"],
+    accent: "#9A3412",
+  },
+  {
     slug: "post-quantum-cryptography-cookbook",
     title: "The Post-Quantum Cookbook: What PQC Is, Why It Is Urgent, and How to Move Your Organisation, Step by Step",
     subtitle: "A complete, sourced guide from first principles to production: the quantum and AI threat, the mathematics, NIST’s standards and deadlines, real lab runs you can repeat, and a recipe for applications and infrastructure",
