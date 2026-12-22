@@ -372,6 +372,10 @@ export default function SixMinutes() {
             </p>
             <p className="display-sm text-[18px] text-[var(--text-primary)]">{previous.title}</p>
           </Link>
+          <Link href="/claude-opus-sonnet-5-6" className="card-hover rounded-[var(--radius-lg)] border border-[var(--border)] bg-[var(--card)] p-5 sm:text-right">
+            <p className="eyebrow text-[var(--text-tertiary)] mb-2">Next article →</p>
+            <p className="display-sm text-[18px] text-[var(--text-primary)]">Claude Opus 5.6, Sonnet 5.6 and Duet</p>
+          </Link>
         </div>
       </section>
     </>

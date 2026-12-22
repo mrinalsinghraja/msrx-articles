@@ -42,6 +42,20 @@ export interface Article {
 /** Newest first. */
 export const articles: Article[] = [
   {
+    slug: "claude-opus-sonnet-5-6",
+    title: "Claude Opus 5.6, Sonnet 5.6 and Duet: What Changed, What It Costs and What Gets Redirected",
+    subtitle: "Anthropic’s 21 December launch in plain words, with the numbers, the new safeguards, the holiday limits and where Claude Duet now stands",
+    description:
+      "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December 2026. This sourced guide covers prices, availability, the published benchmarks and their limits, why some biology, cryptography and AI research requests are now sent to earlier models, double usage limits to 3 January, and what changed in Claude Duet.",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    readingMinutes: 16,
+    levels: ["Beginner", "Intermediate", "Advanced"],
+    series: "The AI World",
+    tags: ["Claude Opus 5.6", "Claude Sonnet 5.6", "Claude Duet", "Anthropic", "AI models", "AI safety", "AI pricing"],
+    accent: "#6D28D9",
+  },
+  {
     slug: "australia-six-minutes-cyber-reports",
     title: "One Report Every Six Minutes: What Australia’s Cyber Agency Counted, and What December 2026’s Breaches Show",
     subtitle: "A source-by-source check of “hacked every six minutes”: what the Signals Directorate’s 82,000 reports measure, what Woolworths and Australia Post said was taken, the minister’s 31-minute claim, and what is not yet shown about AI and linked breaches",
@@ -203,7 +217,7 @@ export const articles: Article[] = [
     description:
       "A sourced guide to Claude Duet, the proactive agent Anthropic announced on 21 October 2026. Using Anthropic’s announcement, product page and X thread, plus its pages on trustworthy agents, Managed Agents and auto mode, it covers what Duet does, how it works, the approval rules, the safety design, the connectors, who can join the waitlist, the usage limits and a practical way to get ready.",
     published: "2026-10-22",
-    updated: "2026-10-22",
+    updated: "2026-12-22",
     readingMinutes: 12,
     levels: ["Beginner", "Intermediate", "Advanced"],
     series: "The AI World",

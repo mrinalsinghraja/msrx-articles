@@ -165,6 +165,9 @@ export default function ClaudeDuetProactiveAgent() {
         <div className="grid lg:grid-cols-[minmax(0,1fr)_15rem] gap-12 xl:gap-20">
           <article className="article-prose min-w-0 max-w-[44rem]">
             {/* ── 1 ─────────────────────────────────────────────────────────*/}
+            <Callout kind="warn" title="Update, 22 December 2026">
+              <p>Since this was published, Claude Duet has left research preview. From 10 December it is open with no waitlist in more than 150 countries on Pro, Max, Ultra and Team plans, but not yet in the EEA, the UK or Switzerland, and it asks for approval less often for routine work (<a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" rel="noopener">Anthropic’s 10 December post</a>). The waitlist and availability details below describe the October launch. See <Link href="/claude-opus-sonnet-5-6">what changed</Link>.</p>
+            </Callout>
             <SectionHeading id="what" level="Beginner" number={1}>What Claude Duet is</SectionHeading>
             <p className="text-[19px] leading-relaxed text-[var(--text-primary)]">
               Claude Duet is a new app from Anthropic in which Claude works as a proactive agent: it comes to you with what needs your attention, completes tasks you ask of it, keeps working when you step away, and checks with you before it acts on your behalf.<Cite slug={S} src={U.ann} />
@@ -348,7 +351,7 @@ export default function ClaudeDuetProactiveAgent() {
               Claude Duet is a bet that the next step after a chat assistant is one that comes to you: a morning brief, background work on its own cloud computer, and a firm habit of asking before it sends, pays, signs or deletes. Anthropic’s safety claims are detailed and consistent with its earlier agent work. What nobody outside Anthropic can yet tell you is how often it gets the judgment right.
             </p>
             <p className="text-[19px] leading-relaxed text-[var(--text-primary)]">
-              <strong>Join the waitlist if you are on Pro or Max in the US, start with low-risk drafts and briefs, and read every approval screen.</strong>
+              <strong>Start with low-risk drafts and briefs, and read every approval screen.</strong>
             </p>
 
             <h3>Quick quiz</h3>
@@ -356,7 +359,7 @@ export default function ClaudeDuetProactiveAgent() {
             <div className="space-y-2 !mt-4">
               {[
                 { q: "What is Claude Duet, in one sentence?", a: "A new Anthropic app where Claude works as a proactive agent: it brings what needs your attention, completes tasks, keeps working when you step away, and checks with you before it acts for you." },
-                { q: "Who can use it today, and what does it cost?", a: "Pro and Max subscribers in the US, by waitlist, as a research preview. It is included in those plans and shares their usage limits. Team and Enterprise are not included yet." },
+                { q: "Who could use it at launch, and what did it cost?", a: "Pro and Max subscribers in the US, by waitlist, as a research preview. It is included in those plans and shares their usage limits. Team and Enterprise are not included yet." },
                 { q: "What must you approve first?", a: "Sending a message, making a payment, signing a document or deleting anything. Trading securities and moving money between accounts are off-limits even with approval." },
                 { q: "Why does Duet not need your phone or laptop on?", a: "It has a virtual machine with its own browser, so it works in the background and notifies you when a task is done or needs review." },
                 { q: "Name two limits Anthropic states.", a: "It may misread what is urgent, and checks run only every few hours so it can miss something in between. Personal errands are weaker than work tasks, and it cannot yet show its browser." },

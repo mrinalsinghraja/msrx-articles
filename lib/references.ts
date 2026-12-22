@@ -34,6 +34,7 @@ const CHECKED_ON: Record<string, string> = {
   "big-tech-post-quantum-call": "2026-12-08",
   "post-quantum-cryptography-cookbook": "2026-12-08",
   "australia-six-minutes-cyber-reports": "2026-12-12",
+  "claude-opus-sonnet-5-6": "2026-12-22",
 };
 
 export function referencesCheckedOn(slug: string): string {
@@ -205,6 +206,13 @@ const references: Record<string, Reference[]> = {
     { authors: "India Brand Equity Foundation (reporting CBRE South Asia)", date: "7 October 2026", title: "India likely to add more than 200 MW of new data centre capacity in H2 2026, pushing total capacity to 2 GW: CBRE", container: "IBEF", url: "https://www.ibef.org/news/india-likely-to-add-more-than-200-mw-of-new-data-centre-capacity-in-h2-2026-pushing-total-capacity-to-2-gw-cbre", kind: "Reporting", note: "CBRE’s figures for India: about 130 MW added in H1 2026, 2 GW expected by end-2026, US$38 billion and US$173 billion of commitments, more than 15% tied to AI (CBRE’s own release was not retrieved)" },
     { authors: "Google", date: "14 October 2025", title: "Our First AI Hub in India, Powered by a $15 Billion Investment", container: "Google India Blog", url: "https://blog.google/intl/en-in/company-news/our-first-ai-hub-in-india-powered-by-a-15-billion-investment/", kind: "Announcement", note: "About US$15 billion over 2026–2030, the Visakhapatnam campus “capable of gigawatt-scale compute capacity”, and the transmission, clean energy and storage it says it will deliver with partners" },
     { authors: "Amazon", title: "Amazon announces it will invest $48 billion in India by 2030", container: "About Amazon", url: "https://www.aboutamazon.com/news/company-news/amazon-india-investment", kind: "Announcement", note: "US$48 billion total for 2026–2030, including an additional US$13 billion for AI and cloud infrastructure and AWS capacity in Mumbai and Hyderabad (the page carries no date; it refers to a 25 June meeting and to a 2025 announcement as past)" },
+  ],
+  "claude-opus-sonnet-5-6": [
+    { authors: "Anthropic", date: "21 December 2026", title: "Introducing Claude Opus 5.6 and Claude Sonnet 5.6", container: "Anthropic", url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6", kind: "Announcement", note: "Models, prices, availability, benchmarks, demonstrations, safeguards, alignment results, data retention and holiday limits" },
+    { authors: "McCandlish, S.", date: "18 December 2026", title: "Expanding our safeguards on AI research", container: "Anthropic", url: "https://www.anthropic.com/news/expanding-safeguards-ai-research", kind: "Announcement", note: "Why pretraining research is blocked, the training changes, visible fallback and the criticism Anthropic expected" },
+    { authors: "Anthropic", date: "10 December 2026", title: "Work has a new rhythm with Claude Duet", container: "Claude (claude.com)", url: "https://claude.com/resources/articles/claude-duet-waitlist-lifted", kind: "Announcement", note: "General availability, the default model that day, what changed after the preview, approvals, connectors and usage limits" },
+    { authors: "Anthropic", date: "10 December 2026", title: "Claude Duet is out of research preview", container: "Claude changelog", url: "https://claude.com/changelog/claude-duet-out-of-research-preview", kind: "Announcement", note: "Team plan switch-on date and that scheduled tasks will not always ask first" },
+    { authors: "Anthropic", date: "23 October 2026, updated 10 December 2026", title: "Claude Duet safety, privacy, and security", container: "Claude (claude.com)", url: "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security", kind: "Announcement", note: "Off-limits actions, the separate check, sensitive information and how credentials are kept from the model" },
   ],
   "claude-duet-proactive-agent": [
     { authors: "Anthropic", date: "21 October 2026", title: "Introducing Claude Duet", container: "Claude (claude.com)", url: "https://claude.com/resources/articles/claude-duet", kind: "Announcement", note: "What Duet is, the morning brief, background work, approvals and off-limits actions, the five safety layers, the sensitive-information classifier, connectors, purchases, availability, usage and limits" },
