@@ -2,8 +2,8 @@
 
 /* ── Design tokens ───────────────────────────────────────────────────────────
    Two themes, one token set. Light is the flagship and the default; dark is
-   selected by the header toggle (persisted) or, on first visit only, by
-   prefers-color-scheme. The inline script in layout.tsx stamps
+   selected only by the header toggle (persisted), never by the device
+   setting. The inline script in layout.tsx stamps
    html[data-theme] before first paint, so there is no flash.
 
    The hero and CTA sit on the --stage surface: in light it matches the paper
